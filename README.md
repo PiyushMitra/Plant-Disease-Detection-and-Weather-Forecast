@@ -124,7 +124,8 @@ AgriCarePro/
 ### 1. Clone the Repository
 
 bash
-git clone https://github.com/Rikk-Bera/Plant-Disease-Detection-and-weather-analysis.git
+git clone https://github.com/PiyushMitra/Plant-Disease-Detection-and-Weather-Forecast.git
+
 cd AgriCarePro
 
 
